@@ -1,0 +1,15 @@
+{
+  "agents": [
+    {
+      "name": "Stock Ticker Agent",
+      "agent_id": "698ef4290ffe304152277b01",
+      "type": "single",
+      "provider": "perplexity",
+      "model": "sonar-reasoning-pro",
+      "has_schedule": true,
+      "schedule_id": "698ef434399dfadeac3744ec",
+      "cron_expression": "*/5 * * * *",
+      "timezone": "America/New_York"
+    }
+  ]
+}

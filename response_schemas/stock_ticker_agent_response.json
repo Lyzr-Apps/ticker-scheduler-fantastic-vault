@@ -1,0 +1,42 @@
+{
+  "agent_name": "Stock Ticker Agent",
+  "agent_id": "698ef4290ffe304152277b01",
+  "description": "Fetches real-time stock prices, market data, and trends for user's watchlist; formats data for dashboard display with price changes and percentages",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "stocks": [
+      {
+        "symbol": "string",
+        "company_name": "string",
+        "current_price": "number",
+        "price_change": "number",
+        "percent_change": "number",
+        "day_high": "number",
+        "day_low": "number",
+        "volume": "string",
+        "trend": "string"
+      }
+    ],
+    "market_summary": "string",
+    "last_updated": "string"
+  },
+  "example_response": {
+    "stocks": [
+      {
+        "symbol": "Stock ticker symbol",
+        "company_name": "Company name",
+        "current_price": 0,
+        "price_change": 0,
+        "percent_change": 0,
+        "day_high": 0,
+        "day_low": 0,
+        "volume": "Trading volume",
+        "trend": "Market trend: bullish, bearish, or neutral"
+      }
+    ],
+    "market_summary": "Brief overall market summary",
+    "last_updated": "ISO timestamp of when data was fetched"
+  }
+}

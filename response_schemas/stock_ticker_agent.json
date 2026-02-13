@@ -1,0 +1,24 @@
+{
+  "agent_name": "Stock Ticker Agent",
+  "agent_id": "698ef4290ffe304152277b01",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "stocks": [
+      {
+        "symbol": "string",
+        "company_name": "string",
+        "current_price": "number",
+        "price_change": "number",
+        "percent_change": "number",
+        "day_high": "number",
+        "day_low": "number",
+        "volume": "string",
+        "trend": "string"
+      }
+    ],
+    "market_summary": "string",
+    "last_updated": "string"
+  }
+}
